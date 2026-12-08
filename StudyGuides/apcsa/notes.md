@@ -435,14 +435,6 @@ a primitive type can be concatenated to a string. Ex. The int is implicitly conv
 
 [Java API Documentation](https://docs.oracle.com/javase/8/docs/api/)
 
-## Traversal
-
-```java
-
-
-
-```
-
-
----
-
+## ArrayList
+`E get(int index)`: `E` means the variable type that was in the `ArrayList`
+`E remove (int index)`: Returns whatever was deleted.
