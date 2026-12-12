@@ -21,10 +21,6 @@
             font-size: 25px;
         }
         main {
-            text-align: center;
-            font-size: 18px;
-            padding: 18px;
-            color: black;
             image-rendering: pixelated;
         }
         
