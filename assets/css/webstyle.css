@@ -22,6 +22,11 @@
         }
         main {
             image-rendering: pixelated;
+            text-align: center;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            font-size: 18px;
+            padding: 18px;
+            color: black;
         }
         
         footer {
