@@ -43,8 +43,8 @@
             background-color: #e3ffe5;
             font-family: Georgia, 'Times New Roman', Times, serif;
             background-image: 
-                linear-gradient(#E7F8C6, rgba(0, 0, 0, 0)),
-                url('https://i.pinimg.com/736x/8d/d9/b6/8dd9b6e70ab1a43414c7450b6fc0f044.jpg'); /* Path to your image */
+                linear-gradient(#e3ffe5, rgba(255, 255, 255, 0.5)),
+                url('https://images.rawpixel.com/image_social_landscape/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcm0yMjJiYXRjaDUta3VsLTM2XzEuanBn.jpg'); /* Path to your image https://i.pinimg.com/736x/8d/d9/b6/8dd9b6e70ab1a43414c7450b6fc0f044.jpg*/
             background-size: cover; /* Ensures the image covers the entire screen */
             background-position: center; /* Centers the image */
             background-attachment: fixed; /* Makes the image fixed when scrolling */
